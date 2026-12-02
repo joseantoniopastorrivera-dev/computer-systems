@@ -1,53 +1,83 @@
-# 💻 Sistemas Informáticos
+<p align="center">
+  <img src="docs/assets/header.svg" alt="Computer Systems: SI, 1st year of DAM, hardware, Linux and networks" width="100%">
+</p>
 
-Operating systems, hardware, networks, and system administration coursework for 1st year of DAM (Desarrollo de Aplicaciones Multiplataforma) / Teoría, prácticas, redes, scripting en Bash, virtualización y administración de sistemas del módulo de Sistemas Informáticos impartido por Miguel Ángel Benito en el IES Isidra de Guzmán.
+<p align="center"><b>Operating systems, hardware, networks and system administration: theory, practicals, Bash scripting, virtualisation and cloud servers.</b></p>
 
----
-
-## 🗂️ Estructura del Repositorio
-
-El repositorio está organizado de forma modular por evaluaciones y contenidos prácticos:
-
-* **`1a-evaluacion/`**: Actividades 1 a 11 (iniciación, distribuciones, cableado, redes, primer servidor, subnetting) y primera red en Cisco Packet Tracer, más el resumen de teoría. Hardware, arquitectura de ordenadores, componentes, redes, cableado (UTP, FTP, STP, fibra), Wi-Fi (2.4 GHz y 5 GHz) y direccionamiento IP/Subnetting.
-* **`2a-evaluacion/`**: Apuntes de comandos Bash y de servidores y DNS, chuleta de servidores y servicios (HTML), prácticas de `grep` y tuberías y el script de menú del examen. Administración de sistemas Linux, consola Bash, tuberías (`|`), filtros avanzados (`grep`, `awk`, `sort`, `wc`, `uniq`), permisos (octales), gestión de procesos (`ps aux`) y automatización mediante scripts (`.sh` y menús interactivos).
-* **`3a-evaluacion/`**: Teoría del examen de la 3ª evaluación. Guías y configuraciones de servidores remotos, protocolos de acceso seguro (SSH), despliegue en la nube (AWS, IP elástica, Security Groups), servidores web (NGINX con wildcards y subdominios) y gestión de DNS.
+Coursework for the Computer Systems module (SI), 1st year of DAM (Multiplatform Application Development), taught by Miguel Ángel Benito at IES Isidra de Guzmán. The repository follows the three terms of the course.
 
 ---
 
-## 📚 Resumen de Contenidos Técnicos
+## Terms
 
-### 1. Hardware y Arquitectura (1ª Evaluación)
-* **Modelo de Von Neumann**: Arquitectura de computación donde la memoria almacena datos e instrucciones en un espacio compartido, procesados secuencialmente por la CPU (Unidad de Control y ALU) a través de un sistema de buses.
-* **Memorias**: 
-  * *RAM*: Volátil y rápida, espacio de trabajo temporal.
-  * *ROM*: No volátil, contiene el firmware de inicio (BIOS/UEFI).
-  * *Caché*: Extremadamente rápida, situada cerca de la CPU para acelerar accesos frecuentes.
-  * *Secundaria (HDD/SSD)*: No volátil, almacenamiento permanente.
-* **Procesadores y Gráficas**: Funcionamiento basado en millones de transistores como interruptores electrónicos. Las GPU procesan datos en paralelo orientadas a gráficos e inteligencia artificial.
-* **Redes y Conectividad**: 
-  * *Cables de red*: UTP (sin blindaje), FTP (lámina general), STP (blindaje por par y global). Fibra óptica monomodo y multimodo.
-  * *Wi-Fi*: Banda de 2.4 GHz (mayor alcance, más saturada) vs. Banda de 5 GHz (mayor velocidad, menos alcance).
-
-### 2. Administración Linux y Scripting en Bash (2ª Evaluación)
-* **Gestión de archivos y filtros**: Comandos esenciales (`ls`, `cd`, `mkdir`, `touch`, `rm`, `mv`) y procesamiento de texto en consola mediante tuberías (`|`) combinando `cat`, `grep`, `awk`, `sort`, `wc` y `uniq`.
-* **Procesos**: Monitorización avanzada con `ps aux`, filtrado de columnas específicas y ordenación por consumo de CPU o memoria.
-* **Permisos**: Gestión de usuarios, grupos y control de accesos mediante valores octales (lectura 4, escritura 2, ejecución 1) y comandos `chmod` / `chown`.
-* **Automatización y Scripts (`.sh`)**: Creación de menús interactivos mediante bucles `while true`, sentencias condicionales `if-else`, validación de rutas y funciones modulares con Bash.
-
-### 3. Servidores, Despliegue y Redes (Cloud & Web) (3ª Evaluación)
-* **SSH (Puerto 22)**: Criptografía asimétrica mediante clave pública en el servidor (`~/.ssh/authorized_keys`) y clave privada en el cliente.
-* **AWS & Seguridad**: Despliegue de instancias Ubuntu, uso de IP elástica para evitar rupturas de DNS tras reinicios, y configuración de *Security Groups* como cortafuegos.
-* **NGINX**: Gestión de bloques de configuración en `/etc/nginx/sites-available/` y enlaces simbólicos en `/etc/nginx/sites-enabled/`. Implementación de expresiones regulares (Regex) para subdominios wildcard (`*`).
-* **DNS**: Resolución de nombres mediante registros tipo `A` (IPv4), `AAAA` (IPv6), `CNAME` (alias), `MX` (correo) y comodines `wildcard`.
+| Folder | Practical work | Topics |
+| --- | --- | --- |
+| `1a-evaluacion/` | Activities 1 to 11 (getting started, distributions, cabling, networks, first server, subnetting), a first network in Cisco Packet Tracer and the theory summary | Hardware, computer architecture, components, networks, cabling (UTP, FTP, STP, fibre), Wi-Fi (2.4 GHz and 5 GHz), IP addressing and subnetting |
+| `2a-evaluacion/` | Notes on Bash commands and on servers and DNS, a servers and services cheat sheet (HTML), `grep` and pipe practicals and the exam menu script | Linux administration, the Bash shell, pipes, advanced filters (`grep`, `awk`, `sort`, `wc`, `uniq`), octal permissions, processes (`ps aux`) and scripting (`.sh` and interactive menus) |
+| `3a-evaluacion/` | Theory for the third-term exam | Remote server guides and configuration, secure access (SSH), cloud deployment (AWS, Elastic IP, security groups), web servers (NGINX with wildcards and subdomains) and DNS |
 
 ---
 
-## 🛠️ Tecnologías y Herramientas
-* **Sistemas Operativos**: Linux (Ubuntu Server / distribuciones de consola) y Windows.
-* **Redes**: Protocolos TCP/IP, SSH, HTTP/HTTPS, DNS y direccionamiento IP.
-* **Automatización**: Bash Scripting, GNU/Linux CLI, SFTP y SCP.
-* **Web Servers**: NGINX y Certbot (SSL/TLS).
-* **Cloud**: Amazon Web Services (AWS).
+## Technical summary
+
+<details>
+<summary><b>Term 1: hardware and architecture</b></summary>
+
+| Topic | Key idea |
+| --- | --- |
+| Von Neumann model | Memory holds data and instructions in one shared space; the CPU (control unit and ALU) processes them in sequence over a bus system |
+| RAM | Volatile and fast: temporary working space |
+| ROM | Non-volatile: holds the boot firmware (BIOS or UEFI) |
+| Cache | Extremely fast and close to the CPU: speeds up frequent accesses |
+| Secondary storage (HDD, SSD) | Non-volatile: permanent storage |
+| Processors and GPUs | Millions of transistors act as electronic switches; GPUs process data in parallel for graphics and artificial intelligence |
+| Network cables | UTP (unshielded), FTP (overall foil), STP (shielded per pair and overall); single-mode and multimode optical fibre |
+| Wi-Fi | 2.4 GHz reaches further and is more crowded; 5 GHz is faster and reaches less |
+
+</details>
+
+<details>
+<summary><b>Term 2: Linux administration and Bash scripting</b></summary>
+
+| Topic | Key idea |
+| --- | --- |
+| Files and filters | Core commands (`ls`, `cd`, `mkdir`, `touch`, `rm`, `mv`) and text processing with pipes combining `cat`, `grep`, `awk`, `sort`, `wc` and `uniq` |
+| Processes | Monitoring with `ps aux`, selecting columns and sorting by CPU or memory use |
+| Permissions | Users, groups and access control with octal values (read 4, write 2, execute 1) and `chmod` and `chown` |
+| Scripts (`.sh`) | Interactive menus with `while true` loops, `if-else` conditions, path validation and modular Bash functions |
+
+</details>
+
+<details>
+<summary><b>Term 3: servers, deployment and networks</b></summary>
+
+| Topic | Key idea |
+| --- | --- |
+| SSH (port 22) | Asymmetric cryptography: the public key on the server (`~/.ssh/authorized_keys`) and the private key on the client |
+| AWS and security | Ubuntu instances, an Elastic IP so DNS survives restarts, and security groups as firewalls |
+| NGINX | Server blocks in `/etc/nginx/sites-available/`, symbolic links in `/etc/nginx/sites-enabled/` and regular expressions for wildcard subdomains |
+| DNS | Name resolution with `A` (IPv4), `AAAA` (IPv6), `CNAME` (alias), `MX` (mail) and wildcard records |
+
+</details>
 
 ---
-&copy; 2025-2026 José Antonio Pastor Rivera | IES Isidra de Guzmán (DAM)
+
+## Stack
+
+| Area | Tools |
+| --- | --- |
+| Operating systems | Linux (Ubuntu Server and console distributions), Windows |
+| Networks | TCP/IP, SSH, HTTP and HTTPS, DNS, IP addressing |
+| Automation | Bash scripting, the GNU/Linux CLI, SFTP and SCP |
+| Web servers | NGINX, Certbot (SSL/TLS) |
+| Cloud | Amazon Web Services (AWS) |
+
+---
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
+
+&copy; 2025-2026 José Antonio Pastor Rivera, IES Isidra de Guzmán (DAM).
