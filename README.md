@@ -8,12 +8,24 @@ Coursework for the Computer Systems module (SI), 1st year of DAM (Multiplatform 
 
 ---
 
+## Getting started
+
+```bash
+git clone https://github.com/joseantoniopastorrivera-dev/computer-systems.git
+cd computer-systems
+bash 2a-evaluacion/script-menu-examen.sh
+```
+
+The exam script opens a numbered menu and prints the Bash command that answers each option. Open the `.odt` files with LibreOffice and the `.pkt` file with Cisco Packet Tracer. GitHub Actions runs markdownlint on every Markdown file; run it locally with `npx markdownlint-cli2 "**/*.md"`.
+
+---
+
 ## Terms
 
 | Folder | Practical work | Topics |
 | --- | --- | --- |
-| `1a-evaluacion/` | Activities 1 to 11 (getting started, distributions, cabling, networks, first server, subnetting), a first network in Cisco Packet Tracer and the theory summary | Hardware, computer architecture, components, networks, cabling (UTP, FTP, STP, fibre), Wi-Fi (2.4 GHz and 5 GHz), IP addressing and subnetting |
-| `2a-evaluacion/` | Notes on Bash commands and on servers and DNS, a servers and services cheat sheet (HTML), `grep` and pipe practicals and the exam menu script | Linux administration, the Bash shell, pipes, advanced filters (`grep`, `awk`, `sort`, `wc`, `uniq`), octal permissions, processes (`ps aux`) and scripting (`.sh` and interactive menus) |
+| `1a-evaluacion/` | Activities 1 to 5 and 7 to 11 (getting started, distributions, cabling, networks, first server, subnetting), a binary-to-decimal exercise, a first network in Cisco Packet Tracer, a list of likely exam questions and the theory summary | Hardware, computer architecture, components, networks, cabling (UTP, FTP, STP, fibre), Wi-Fi (2.4 GHz and 5 GHz), IP addressing and subnetting |
+| `2a-evaluacion/` | Notes on Bash commands and on servers and DNS, a servers and services cheat sheet (HTML), `grep` and pipe practicals, pipe exercises with solutions, a menu exercise, an exam exercise guide and the exam menu script | Linux administration, the Bash shell, pipes, advanced filters (`grep`, `awk`, `sort`, `wc`, `uniq`), octal permissions, processes (`ps aux`) and scripting (`.sh` and interactive menus) |
 | `3a-evaluacion/` | Theory for the third-term exam | Remote server guides and configuration, secure access (SSH), cloud deployment (AWS, Elastic IP, security groups), web servers (NGINX with wildcards and subdomains) and DNS |
 
 ---
@@ -78,6 +90,6 @@ Coursework for the Computer Systems module (SI), 1st year of DAM (Multiplatform 
 
 | | Name | GitHub | Role |
 | --- | --- | --- | --- |
-| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Creator |
 
 &copy; 2025-2026 José Antonio Pastor Rivera, IES Isidra de Guzmán (DAM).
