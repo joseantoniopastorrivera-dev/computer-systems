@@ -2,7 +2,7 @@
   <img src="docs/assets/header.svg" alt="Computer Systems: SI, 1st year of DAM, hardware, Linux and networks" width="100%">
 </p>
 
-<p align="center"><b>Operating systems, hardware, networks and system administration: theory, practicals, Bash scripting, virtualisation and cloud servers.</b></p>
+<p align="center"><b>Operating systems, hardware, networks and system administration: theory, practicals, Bash scripting and cloud servers.</b></p>
 
 Coursework for the Computer Systems module (SI), 1st year of DAM (Multiplatform Application Development), taught by Miguel Ángel Benito at IES Isidra de Guzmán. The repository follows the three terms of the course.
 
