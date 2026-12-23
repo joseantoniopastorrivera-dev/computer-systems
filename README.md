@@ -2,7 +2,7 @@
   <img src="docs/assets/header.svg" alt="Computer Systems: SI, 1st year of DAM, hardware, Linux and networks" width="100%">
 </p>
 
-<p align="center"><b>Operating systems, hardware, networks and system administration: theory, practicals, Bash scripting, virtualisation and cloud servers.</b></p>
+<p align="center"><b>Operating systems, hardware, networks and system administration: theory, practicals, Bash scripting and cloud servers.</b></p>
 
 Coursework for the Computer Systems module (SI), 1st year of DAM (Multiplatform Application Development), taught by Miguel Ángel Benito at IES Isidra de Guzmán. The repository follows the three terms of the course.
 
@@ -42,7 +42,7 @@ The exam script opens a numbered menu and prints the Bash command that answers e
 | ROM | Non-volatile: holds the boot firmware (BIOS or UEFI) |
 | Cache | Extremely fast and close to the CPU: speeds up frequent accesses |
 | Secondary storage (HDD, SSD) | Non-volatile: permanent storage |
-| Processors and GPUs | Millions of transistors act as electronic switches; GPUs process data in parallel for graphics and artificial intelligence |
+| Processors and GPUs | Billions of transistors act as electronic switches; GPUs process data in parallel for graphics and artificial intelligence |
 | Network cables | UTP (unshielded), FTP (overall foil), STP (shielded per pair and overall); single-mode and multimode optical fibre |
 | Wi-Fi | 2.4 GHz reaches further and is more crowded; 5 GHz is faster and reaches less |
 
@@ -56,7 +56,7 @@ The exam script opens a numbered menu and prints the Bash command that answers e
 | Files and filters | Core commands (`ls`, `cd`, `mkdir`, `touch`, `rm`, `mv`) and text processing with pipes combining `cat`, `grep`, `awk`, `sort`, `wc` and `uniq` |
 | Processes | Monitoring with `ps aux`, selecting columns and sorting by CPU or memory use |
 | Permissions | Users, groups and access control with octal values (read 4, write 2, execute 1) and `chmod` and `chown` |
-| Scripts (`.sh`) | Interactive menus with `while true` loops, `if-else` conditions, path validation and modular Bash functions |
+| Scripts (`.sh`) | Interactive menus with `while true` loops, `if-else` conditions, path validation and Bash functions |
 
 </details>
 
@@ -66,7 +66,7 @@ The exam script opens a numbered menu and prints the Bash command that answers e
 | Topic | Key idea |
 | --- | --- |
 | SSH (port 22) | Asymmetric cryptography: the public key on the server (`~/.ssh/authorized_keys`) and the private key on the client |
-| AWS and security | Ubuntu instances, an Elastic IP so DNS survives restarts, and security groups as firewalls |
+| AWS and security | Ubuntu instances, an Elastic IP so DNS keeps working after the instance stops and starts, and security groups as firewalls |
 | NGINX | Server blocks in `/etc/nginx/sites-available/`, symbolic links in `/etc/nginx/sites-enabled/` and regular expressions for wildcard subdomains |
 | DNS | Name resolution with `A` (IPv4), `AAAA` (IPv6), `CNAME` (alias), `MX` (mail) and wildcard records |
 
