@@ -66,7 +66,7 @@ The exam script opens a numbered menu and prints the Bash command that answers e
 | Topic | Key idea |
 | --- | --- |
 | SSH (port 22) | Asymmetric cryptography: the public key on the server (`~/.ssh/authorized_keys`) and the private key on the client |
-| AWS and security | Ubuntu instances, an Elastic IP so DNS survives restarts, and security groups as firewalls |
+| AWS and security | Ubuntu instances, an Elastic IP so DNS keeps working after the instance stops and starts, and security groups as firewalls |
 | NGINX | Server blocks in `/etc/nginx/sites-available/`, symbolic links in `/etc/nginx/sites-enabled/` and regular expressions for wildcard subdomains |
 | DNS | Name resolution with `A` (IPv4), `AAAA` (IPv6), `CNAME` (alias), `MX` (mail) and wildcard records |
 
