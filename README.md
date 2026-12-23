@@ -56,7 +56,7 @@ The exam script opens a numbered menu and prints the Bash command that answers e
 | Files and filters | Core commands (`ls`, `cd`, `mkdir`, `touch`, `rm`, `mv`) and text processing with pipes combining `cat`, `grep`, `awk`, `sort`, `wc` and `uniq` |
 | Processes | Monitoring with `ps aux`, selecting columns and sorting by CPU or memory use |
 | Permissions | Users, groups and access control with octal values (read 4, write 2, execute 1) and `chmod` and `chown` |
-| Scripts (`.sh`) | Interactive menus with `while true` loops, `if-else` conditions, path validation and modular Bash functions |
+| Scripts (`.sh`) | Interactive menus with `while true` loops, `if-else` conditions, path validation and Bash functions |
 
 </details>
 
