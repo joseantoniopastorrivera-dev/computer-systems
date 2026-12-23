@@ -42,7 +42,7 @@ The exam script opens a numbered menu and prints the Bash command that answers e
 | ROM | Non-volatile: holds the boot firmware (BIOS or UEFI) |
 | Cache | Extremely fast and close to the CPU: speeds up frequent accesses |
 | Secondary storage (HDD, SSD) | Non-volatile: permanent storage |
-| Processors and GPUs | Millions of transistors act as electronic switches; GPUs process data in parallel for graphics and artificial intelligence |
+| Processors and GPUs | Billions of transistors act as electronic switches; GPUs process data in parallel for graphics and artificial intelligence |
 | Network cables | UTP (unshielded), FTP (overall foil), STP (shielded per pair and overall); single-mode and multimode optical fibre |
 | Wi-Fi | 2.4 GHz reaches further and is more crowded; 5 GHz is faster and reaches less |
 
